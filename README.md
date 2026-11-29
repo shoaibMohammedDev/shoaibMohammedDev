@@ -20,7 +20,7 @@ I build production-grade, scalable web applications with a focus on **secure mul
 
 ## 🛠️ Tech Stack
 
-- **Frontend:** Next.js (App Router), React 19, TypeScript, Tailwind CSS v4, Zustand, TanStack Query
+- **Frontend:** Next.js (App Router), React 19, TypeScript, Tailwind CSS v4, shadcn/ui, Zustand, TanStack Query
 - **Backend:** Node.js, NestJS, Python (FastAPI), REST, WebSockets (Socket.IO)
 - **Data & AI:** PostgreSQL, Prisma ORM, Redis, pgvector (RAG), Groq API / Ollama
 - **DevOps & Cloud:** Docker, Turborepo, Terraform, AWS (Lambda, SQS), Vercel, Render
