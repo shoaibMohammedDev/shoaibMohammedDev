@@ -1,31 +1,46 @@
-### Shoaib Mohammed
-**Software Engineer** — Chattogram, Bangladesh *(Available Worldwide)*
+# Hi, I'm Shoaib Mohammed 👋
 
-<p align="left">
-  <a href="https://shoaibmohammed.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/shoaibmohammed-me/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:contact.shoaibmohammed@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+**Senior Full-Stack & Platform Engineer** based in Chattogram, Bangladesh 🇧🇩
+🌍 Open to worldwide remote opportunities | 📩 developer.shoaibmohammed@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/shoaibmohammed)
+
+I build production-grade, scalable web applications with a focus on **secure multi-tenancy, real-time collaboration, and clean system architecture**. I don't just write code; I design systems that solve real business problems like data isolation, race conditions, and infrastructure scalability.
 
 ---
 
-I build secure, high-performance web applications, scalable SaaS platforms, and robust backend architectures. With a strong foundation in systems engineering and application security, I bridge the gap between clean product interfaces and resilient server-side infrastructure.
+## 🔥 Featured Projects
+
+| Project | Focus | Key Technologies |
+| :--- | :--- | :--- |
+| **[🏆 OrbitCRM](https://github.com/shoaibMohammedDev/orbitcrm)** | Enterprise SaaS & AI | Next.js, NestJS, Turborepo, PostgreSQL (pgvector), Python (FastAPI) |
+| **[🛒 ShopForge](https://github.com/shoaibMohammedDev/shopforge)** | Complex Domain Logic | Next.js, Prisma, Stripe, Domain-Driven Design (DDD) |
+| **[⚡ TeamFlow](https://github.com/shoaibMohammedDev/teamflow)** | Real-Time Frontend | React 19, Socket.IO, Zustand, TanStack Query, @dnd-kit |
+| **[☁️ AWS Event Engine](https://github.com/shoaibMohammedDev/aws-event-engine)** | Cloud & DevOps | Terraform, AWS Lambda, SQS, LocalStack (100% IaC) |
 
 ---
 
-#### 🛠️ Tech Stack & Systems
+## 🛠️ Tech Stack
 
-<p align="left">
-  <a href="#"><img src="https://skillicons.dev/icons?i=ts,js,py,c,bash" alt="Languages" /></a><br/>
-  <a href="#"><img src="https://skillicons.dev/icons?i=nextjs,react,nodejs,nestjs,tailwind" alt="Frameworks" /></a><br/>
-  <a href="#"><img src="https://skillicons.dev/icons?i=postgres,redis,prisma,docker,linux,aws,git" alt="Infrastructure" /></a>
-</p>
-
-- **Core Languages:** TypeScript, Python, SQL, C (Systems Foundations)
-- **Application Engineering:** Next.js, React, Node.js, NestJS, REST & GraphQL APIs
-- **Database & State:** PostgreSQL (Relational Architecture), Redis (Caching & Queues), Prisma ORM
-- **Infrastructure & Security:** Docker, Linux Environments, CI/CD, AWS Cloud, AppSec Fundamentals
+- **Frontend:** Next.js (App Router), React 19, TypeScript, Tailwind CSS v4, Zustand, TanStack Query
+- **Backend:** Node.js, NestJS, Python (FastAPI), REST, WebSockets (Socket.IO)
+- **Data & AI:** PostgreSQL, Prisma ORM, Redis, pgvector (RAG), Groq API / Ollama
+- **DevOps & Cloud:** Docker, Turborepo, Terraform, AWS (Lambda, SQS), Vercel, Render
 
 ---
 
-*Open to engineering roles, enterprise SaaS contracts, and systems-focused development.*
+## 💡 Engineering Philosophy: What I Solve
+
+- **🔒 Secure Multi-Tenancy:** Enforcing strict workspace isolation at the application and database layers to prevent data leakage in SaaS products.
+- **⚡ Performance & UX:** Implementing Optimistic UI updates and intelligent caching to make complex interfaces (like Kanban boards) feel instantaneous.
+- **🏗️ Scalable Architecture:** Utilizing Monorepos (Turborepo), Domain-Driven Design, and Event-Driven patterns (SQS/Lambda) to ensure codebases remain maintainable as teams grow.
+- **🛡️ Security First:** Choosing opaque, revocable session cookies over stateless JWTs, and implementing strict Zod validation and RBAC at every API boundary.
+
+---
+
+## 📫 Let's Connect
+
+I am actively looking for **Senior Full-Stack or Platform Engineer** roles with forward-thinking, remote-first companies.
+
+- 📧 **Email:** [developer.shoaibmohammed@gmail.com](mailto:developer.shoaibmohammed@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/shoaibmohammed](https://linkedin.com/in/shoaibmohammed)
+
+*Check out my pinned repositories below for deep dives into the code, architecture diagrams, and local setup instructions.*
