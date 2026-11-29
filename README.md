@@ -22,7 +22,7 @@ I build production-grade, scalable web applications with a focus on **secure mul
 
 - **Frontend:** Next.js (App Router), React 19, TypeScript, Tailwind CSS v4, shadcn/ui, Zustand, TanStack Query
 - **Backend:** Node.js, NestJS, Python (FastAPI), REST, WebSockets (Socket.IO)
-- **Data & AI:** PostgreSQL, Prisma ORM, Redis, pgvector (RAG), Groq API / Ollama
+- **Data - **Data & AI:** PostgreSQL, Prisma ORM, Redis, pgvector (RAG), Groq API / Ollama AI:** PostgreSQL, Prisma ORM, Redis, pgvector (RAG), Ollama (local) + cloud AI APIs
 - **DevOps & Cloud:** Docker, Turborepo, Terraform, AWS (Lambda, SQS), Vercel, Render
 
 ---
