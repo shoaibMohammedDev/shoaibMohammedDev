@@ -18,16 +18,6 @@ I build production-grade, scalable web applications with a focus on **secure mul
 | **[🛒 ShopForge](https://github.com/shoaibMohammedDev/shopforge)** | Complex Domain Logic | Next.js, Prisma, Stripe, Domain-Driven Design (DDD) |
 | **[⚡ TeamFlow](https://github.com/shoaibMohammedDev/teamflow)** | Real-Time Frontend | React 19, Socket.IO, Zustand, TanStack Query, @dnd-kit |
 | **[☁️ AWS Event Engine](https://github.com/shoaibMohammedDev/aws-event-engine)** | Cloud & DevOps | Terraform, AWS Lambda, SQS, LocalStack (100% IaC) |
-
----
-
-## 🛠️ Tech Stack
-
-- **Frontend:** Next.js (App Router), React 19, TypeScript, Tailwind CSS v4, shadcn/ui, Zustand, TanStack Query
-- **Backend:** Node.js, NestJS, Python (FastAPI), REST, WebSockets (Socket.IO)
-- **Data - **Data & AI:** PostgreSQL, Prisma ORM, Redis, pgvector (RAG), Cloud API / Ollama AI:** PostgreSQL, Prisma ORM, Redis, pgvector (RAG), Ollama (local) + cloud AI APIs
-- **DevOps & Cloud:** Docker, Turborepo, Terraform, AWS (Lambda, SQS), Vercel, Render
-
 ---
 ## 🛠️ Tech Stack
 
