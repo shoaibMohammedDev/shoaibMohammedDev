@@ -8,6 +8,12 @@ Based in Chattogram, Bangladesh 🇧🇩
 
 </div>
 
+# Hi, I'm Shoaib Mohammed 👋
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=false&vCenter=true&width=550&height=40&lines=Senior+Full-Stack+%26+Platform+Engineer;Building+Multi-Tenant+SaaS+%26+AI+Systems;Architecting+Real-Time+Web+Apps)](https://git.io/typing-svg)
+
+Based in Chattogram, Bangladesh 🇧🇩
+
 🌍 Open to worldwide remote opportunities | 📩 developer.shoaibmohammed@gmail.com | 🔗 [LinkedIn](https://linkedin.com/in/shoaibmohammed)
 
 I build production-grade, scalable web applications with a focus on **secure multi-tenancy, real-time collaboration, and clean system architecture**. I don't just write code; I design systems that solve real business problems like data isolation, race conditions, and infrastructure scalability.
