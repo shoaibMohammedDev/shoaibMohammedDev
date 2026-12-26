@@ -29,7 +29,23 @@ I build production-grade, scalable web applications with a focus on **secure mul
 - **DevOps & Cloud:** Docker, Turborepo, Terraform, AWS (Lambda, SQS), Vercel, Render
 
 ---
+## 🛠️ Tech Stack
 
+**Frontend**  
+[![Frontend](https://skillicons.dev/icons?i=nextjs,react,ts,tailwind)](https://skillicons.dev)  
+*Next.js (App Router), React 19, TypeScript, Tailwind CSS v4, shadcn/ui, Zustand, TanStack Query*
+
+**Backend**  
+[![Backend](https://skillicons.dev/icons?i=nodejs,nestjs,python,fastapi)](https://skillicons.dev)  
+*Node.js, NestJS, Python (FastAPI), REST, WebSockets (Socket.IO)*
+
+**Data & AI**  
+[![Data & AI](https://skillicons.dev/icons?i=postgres,prisma,redis)](https://skillicons.dev)  
+*PostgreSQL, Prisma ORM, Redis, pgvector (RAG), Ollama (local) + Cloud AI APIs*
+
+**DevOps & Cloud**  
+[![DevOps & Cloud](https://skillicons.dev/icons?i=docker,terraform,aws,vercel)](https://skillicons.dev)  
+*Docker, Turborepo, Terraform, AWS (Lambda, SQS), Vercel, Render*
 ## 💡 Engineering Philosophy: What I Solve
 
 - **🔒 Secure Multi-Tenancy:** Enforcing strict workspace isolation at the application and database layers to prevent data leakage in SaaS products.
