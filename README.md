@@ -47,7 +47,7 @@ I build production-grade, scalable web applications with a focus on **secure mul
 
 ## 📫 Let's Connect
 
-I am actively looking for **Senior Full-Stack or Platform Engineer** roles with forward-thinking, remote-first companies.
+I am actively looking for **Full-Stack or Platform Engineer** roles with forward-thinking, remote-first companies.
 
 - 📧 **Email:** [developer.shoaibmohammed@gmail.com](mailto:developer.shoaibmohammed@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/shoaibmohammed](https://linkedin.com/in/shoaibmohammed)
