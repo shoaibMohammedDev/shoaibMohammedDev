@@ -1,6 +1,8 @@
 # 👋 Hi, I'm Shoaib Mohammed
 
-## Full-Stack Software Engineer | Backend & Systems Engineering | AI Applications
+<p align="left">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=58A6FF&width=600&lines=Full-Stack+Software+Engineer;Backend+%26+Systems+Engineering;AI+Applications" alt="Typing SVG" />
+</p>
 
 <p align="left">
   <a href="mailto:developer.shoaibmohammed@gmail.com">
